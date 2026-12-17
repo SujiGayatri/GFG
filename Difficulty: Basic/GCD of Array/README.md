@@ -1,0 +1,5 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/gcd-of-array0614/1?source=explore">GCD of Array</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given an array <strong>arr[]</strong> consisting of positive integers, find the GCD of all the elements in the array.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input:</strong> arr = [1, 2, 3]
+<strong>Output:</strong> 1
+<strong>Explanation:</strong> GCD of 1, 2 and 3 is 1.</span></pre><pre><span style="font-size: 18px;"><strong>Input:</strong> arr = [2, 4, 6, 8]
+<strong>Output:</strong> 2
+<strong>Explanation:</strong> GCD of all the numbers is 2.</span></pre></div><p><span style=font-size:18px><strong>Company Tags : </strong><br><code>Wipro</code>&nbsp;<code>SAP Labs</code>&nbsp;<br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
