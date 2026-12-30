@@ -1,0 +1,5 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/sum-of-fifth-powers-of-the-first-n-natural-numbers3415/1?source=explore">Sum of fifth powers of the first n natural numbers</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given a positive integer n, find the sum of the fifth powers of the first n natural numbers.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 2
+<strong>Output: </strong>33
+<strong>Explanation: </strong>The sum is calculated as 1<sup>5</sup>+2<sup>5</sup>=1+32=33.</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 3
+<strong>Output: </strong>276
+<strong>Explanation: </strong>The sum is calculated as 1<sup>5</sup>+2<sup>5</sup>+3<sup>5</sup>=1+32+243=276.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Number Theory</code>&nbsp;<code>Mathematics</code>&nbsp;<code>series</code>&nbsp;
